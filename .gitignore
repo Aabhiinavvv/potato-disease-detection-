@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+*.h5
+*.pb
+*.ckpt
+saved_models/
+env/
+venv/
+*.log
+saved_models plant_disease 1/
+data/
